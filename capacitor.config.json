@@ -1,0 +1,6 @@
+{
+  "appId": "com.apex94.drift",
+  "appName": "Apex 94 Drift",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

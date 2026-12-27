@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Apex 94 Drift</title>
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#d92626" />
+  <style>
+    * { box-sizing: border-box; touch-action: none; user-select: none; }
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #120d1d; font-family: system-ui, sans-serif; color: #fff; }
+    canvas { display: block; width: 100vw; height: 100vh; }
+    .hud { position: fixed; top: 12px; left: 12px; right: 12px; display: flex; justify-content: space-between; align-items: center; pointer-events: none; font-weight: 700; text-shadow: 0 2px 8px #000; }
+    .pill { background: rgba(0,0,0,.55); border: 1px solid rgba(255,255,255,.2); padding: 6px 12px; border-radius: 999px; font-size: 13px; color: #fff; }
+    .controls { position: fixed; inset: 0; pointer-events: none; }
+    .btn { pointer-events: auto; position: fixed; border-radius: 50%; border: 2px solid rgba(255,255,255,.35); background: rgba(0,0,0,.5); color: #fff; font-weight: 700; display: grid; place-items: center; }
+    #wheel { left: 18px; bottom: 18px; width: 112px; height: 112px; font-size: 12px; }
+    #dpad { left: 144px; bottom: 26px; width: 96px; height: 96px; border-radius: 24px; grid-template-columns: repeat(3,1fr); gap: 2px; padding: 4px; }
+    #dpad span { display: grid; place-items: center; background: rgba(255,255,255,.08); border-radius: 8px; }
+    #drift { right: 112px; bottom: 24px; width: 68px; height: 68px; }
+    #boost { right: 22px; bottom: 106px; width: 68px; height: 68px; background: rgba(255,120,0,.65); }
+    #gas   { right: 22px; bottom: 22px; width: 76px; height: 76px; border-radius: 18px; background: rgba(30,190,90,.65); }
+    #audioBtn { pointer-events: auto; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="hud">
+    <div class="pill" id="stats">CAR #94 · NITRO 100% · 0 KM/H</div>
+    <button class="pill" id="audioBtn">Sound: OFF</button>
+  </div>
+  <canvas id="c"></canvas>
+  <div class="controls">
+    <div class="btn" id="wheel">STEER</div>
+    <div class="btn" id="dpad"><span></span><span>▲</span><span></span><span>◀</span><span>●</span><span>▶</span><span></span><span>▼</span><span></span></div>
+    <div class="btn" id="drift">DRIFT</div>
+    <div class="btn" id="boost">NITRO</div>
+    <div class="btn" id="gas">GAS</div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

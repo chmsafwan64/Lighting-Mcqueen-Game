@@ -1,0 +1,9 @@
+{
+  "name": "Apex 94 Drift",
+  "short_name": "Apex94",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#120d1d",
+  "theme_color": "#d92626"
+}
